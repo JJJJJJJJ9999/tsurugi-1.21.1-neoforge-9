@@ -1,0 +1,1 @@
+{ "parent": "minecraft:item/generated", "textures": { "layer0": "tsurugi:item/tsurugi_leggings" } }
